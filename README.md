@@ -6,7 +6,7 @@ A full-stack social app demo with a Next.js frontend and a separate TypeScript/E
 
 - Next.js 14, React, and TypeScript
 - Express and TypeScript API
-- Socket-free local HTTP API on port 4000
+- Express REST API on port 4000
 
 ## Run locally
 
